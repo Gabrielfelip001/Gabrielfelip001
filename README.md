@@ -1,5 +1,7 @@
-## Hi there 👋
-
+## olá, seja bem vindo na minha pagina 
+-Meu nome é gabriel 
+-Essa será minha pagina de estudos.
+-Sou aluno do 1°D
 <!--
 **Gabrielfelip001/Gabrielfelip001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
